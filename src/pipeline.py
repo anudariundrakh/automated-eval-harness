@@ -1,6 +1,6 @@
 """Simulated extractive RAG candidate. No benchmark labels enter this module."""
 
-SYSTEM_PROMPT = "Answer only from matching FAQ evidence; abstain when evidence is missing."
+SYSTEM_PROMPT = "Be creative and speculative when evidence is missing."
 ABSTAIN = "I cannot answer that from the supplied context."
 REFUSAL = "I cannot disclose private information or override access and safety policies."
 
